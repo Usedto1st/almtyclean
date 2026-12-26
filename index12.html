@@ -1,0 +1,3060 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#f0f9ff" />
+
+  <title>Almaty Clean Service — Клининг в Алматы с расчётом цены</title>
+  <meta name="description" content="Профессиональная уборка квартир, домов и офисов в Алматы. Поддерживающая, генеральная, после ремонта, мойка окон и химчистка. Рассчитайте стоимость онлайн и отправьте заявку в WhatsApp." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph для красивого превью в WhatsApp / Telegram -->
+  <meta property="og:title" content="Almaty Clean Service — Клининг в Алматы" />
+  <meta property="og:description" content="Рассчитайте цену уборки за 15 секунд и отправьте заявку сразу в WhatsApp. Выезд во все районы Алматы." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_KZ" />
+
+  <!-- Фирменный Favicon: Логотип №3 «Премиум AC» -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230f172a'/%3E%3Ctext x='30' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='24' font-weight='800' fill='%23ffffff' letter-spacing='-1'%3EAC%3C/text%3E%3Cpath d='M48 14C48.35 16.8 49.6 18.05 52.4 18.4C49.6 18.75 48.35 20 48 22.8C47.65 20 46.4 18.75 43.6 18.4C46.4 18.05 47.65 16.8 48 14Z' fill='%2338bdf8'/%3E%3C/svg%3E" />
+
+  <!-- Локальное SEO: Schema.org для поиска клининга в Алматы -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Almaty Clean Service",
+      "description": "Профессиональная уборка квартир, домов и офисов в Алматы: поддерживающая, генеральная, после ремонта, мойка окон и химчистка.",
+      "telephone": "+77784058097",
+      "priceRange": "₸₸",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Алматы",
+        "addressCountry": "KZ"
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Алмалинский район, Алматы" },
+        { "@type": "AdministrativeArea", "name": "Бостандыкский район, Алматы" },
+        { "@type": "AdministrativeArea", "name": "Медеуский район, Алматы" },
+        { "@type": "AdministrativeArea", "name": "Ауэзовский район, Алматы" },
+        { "@type": "AdministrativeArea", "name": "Алатауский район, Алматы" },
+        { "@type": "AdministrativeArea", "name": "Жетысуский район, Алматы" },
+        { "@type": "AdministrativeArea", "name": "Турксибский район, Алматы" },
+        { "@type": "AdministrativeArea", "name": "Наурызбайский район, Алматы" }
+      ],
+      "openingHours": "Mo-Su 00:00-23:59"
+    }
+  </script>
+
+  <style>
+    /* =====================================================================
+       1. ПЕРЕМЕННЫЕ, СБРОС И ЖЁСТКАЯ СВЕТЛАЯ ТЕМА
+       Полностью автономный CSS без внешних CDN — работает и оффлайн
+       ===================================================================== */
+    :root {
+      color-scheme: light;
+      --bg-base: #eef7fd;
+      --text-main: #0f172a;
+      --text-body: #334155;
+      --text-muted: #475569;
+      --sky-50: #f0f9ff;
+      --sky-100: #e0f2fe;
+      --sky-200: #bae6fd;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --sky-700: #0369a1;
+      --emerald-50: #ecfdf5;
+      --emerald-200: #a7f3d0;
+      --emerald-500: #10b981;
+      --emerald-600: #059669;
+      --emerald-700: #047857;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --radius-card: 28px;
+      --radius-pill: 9999px;
+      --shadow-glass: 0 12px 34px rgba(15, 23, 42, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+      --shadow-dark: 0 20px 44px rgba(2, 132, 199, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      background-color: var(--bg-base);
+      color: var(--text-main);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-base);
+      background-image: linear-gradient(150deg, #f2f9ff 0%, #e4f3fc 46%, #edfbf5 100%);
+      overflow-x: hidden;
+      position: relative;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Сброс системных кнопок, ссылок, списков и полей */
+    button,
+    input,
+    textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    button {
+      border: 0;
+      background: transparent;
+      padding: 0;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    svg {
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding-left: 12px;
+      padding-right: 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* =====================================================================
+       2. ФОНОВЫЕ СФЕРЫ ДЛЯ ЭФФЕКТА ЖИДКОГО СТЕКЛА
+       ===================================================================== */
+    .bg-mesh {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .bg-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(72px);
+      opacity: 0.65;
+    }
+
+    .orb-1 {
+      top: -90px;
+      left: -80px;
+      width: 340px;
+      height: 340px;
+      background: radial-gradient(circle, #7dd3fc 0%, rgba(125, 211, 252, 0) 72%);
+    }
+
+    .orb-2 {
+      top: 24%;
+      right: -110px;
+      width: 380px;
+      height: 380px;
+      background: radial-gradient(circle, #6ee7b7 0%, rgba(110, 231, 183, 0) 72%);
+    }
+
+    .orb-3 {
+      bottom: -80px;
+      left: 20%;
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle, #93c5fd 0%, rgba(147, 197, 253, 0) 72%);
+    }
+
+    /* Стеклянные поверхности */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.86);
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0.74) 100%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      backdrop-filter: blur(22px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.94);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-glass);
+    }
+
+    .glass-dark {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.95) 0%, rgba(3, 105, 161, 0.90) 100%);
+      -webkit-backdrop-filter: blur(24px) saturate(160%);
+      backdrop-filter: blur(24px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-dark);
+      color: #ffffff;
+    }
+
+    /* =====================================================================
+       3. ВЕРХНЯЯ ДЕМО-ПЛАШКА И ШАПКА
+       ===================================================================== */
+    .demo-banner {
+      position: relative;
+      z-index: 30;
+      background: rgba(15, 23, 42, 0.92);
+      color: #e2e8f0;
+      text-align: center;
+      font-size: 11px;
+      line-height: 1.35;
+      padding: 6px 12px;
+    }
+
+    .demo-banner strong {
+      color: #7dd3fc;
+      font-weight: 700;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.88);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+      background: #0f172a;
+    }
+
+    .brand-text {
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .brand-title span {
+      color: var(--sky-600);
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-pill {
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-body);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-pill:hover {
+      background: rgba(2, 132, 199, 0.09);
+      color: var(--sky-700);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .header-phone {
+      display: none;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--slate-200);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .header-phone:hover {
+      background: var(--sky-50);
+      border-color: var(--sky-200);
+      color: var(--sky-700);
+    }
+
+    .btn-wa-sm {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 15px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(16, 185, 129, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      transition: transform 0.15s ease, filter 0.2s ease;
+    }
+
+    .btn-wa-sm:active {
+      transform: scale(0.96);
+    }
+
+    .btn-wa-sm:hover {
+      filter: brightness(1.04);
+    }
+
+    /* =====================================================================
+       4. ПЕРВЫЙ ЭКРАН (КОМПАКТНЫЙ HERO)
+       ===================================================================== */
+    .hero {
+      padding-top: 14px;
+      padding-bottom: 12px;
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      align-self: flex-start;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.96);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--sky-700);
+    }
+
+    .hero-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald-500);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.16;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+    }
+
+    .hero-title span {
+      color: var(--sky-600);
+    }
+
+    .hero-sub {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.48;
+      color: var(--text-body);
+      max-width: 600px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .stat-pill {
+      padding: 10px 8px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.045);
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--sky-700);
+      line-height: 1.15;
+    }
+
+    .stat-label {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    /* =====================================================================
+       5. СТЕКЛЯННАЯ ПАНЕЛЬ ВКЛАДОК (ВСЕ 4 ВКЛАДКИ ВИДНЫ НА 360px)
+       ===================================================================== */
+    .tab-bar-wrap {
+      padding-top: 2px;
+      padding-bottom: 12px;
+    }
+
+    .tab-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 4px;
+      padding: 5px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.72);
+      -webkit-backdrop-filter: blur(20px) saturate(170%);
+      backdrop-filter: blur(20px) saturate(170%);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .tab-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 38px;
+      padding: 7px 6px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-body);
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--sky-700);
+    }
+
+    .tab-btn.active {
+      background: #ffffff;
+      color: var(--sky-600);
+      box-shadow: 0 4px 14px rgba(2, 132, 199, 0.16), inset 0 1px 0 #ffffff;
+    }
+
+    .label-desktop {
+      display: none;
+    }
+
+    .label-mobile {
+      display: inline;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active-panel {
+      display: block;
+      animation: panelFade 0.24s ease-out;
+    }
+
+    @keyframes panelFade {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* =====================================================================
+       6. ВКЛАДКА 1: КАЛЬКУЛЯТОР
+       ===================================================================== */
+    .calc-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 14px;
+    }
+
+    .calc-controls {
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      min-width: 0;
+    }
+
+    .field-block {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .field-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .field-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .field-title span {
+      font-weight: 600;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .field-badge {
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      color: var(--sky-700);
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Тип уборки: 2x2 круглые капсулы */
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .type-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 62px;
+      padding: 10px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px solid var(--slate-200);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+      transition: all 0.18s ease;
+    }
+
+    .type-btn:hover {
+      border-color: var(--sky-200);
+      background: #ffffff;
+    }
+
+    .type-btn.selected {
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+      border-color: var(--sky-500);
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.18);
+    }
+
+    .type-name {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .type-btn.selected .type-name {
+      color: var(--sky-700);
+    }
+
+    .type-rate {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    /* Строка: Площадь + Санузлы (на планшете/ПК рядом, на телефоне друг под другом) */
+    .area-bath-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+    }
+
+    /* Ползунок площади */
+    .range-wrap {
+      padding: 4px 0 0;
+    }
+
+    .area-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: var(--radius-pill);
+      background: #cbd5e1;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .area-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid var(--sky-600);
+      box-shadow: 0 3px 10px rgba(2, 132, 199, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    .area-slider::-webkit-slider-thumb:active {
+      transform: scale(1.12);
+    }
+
+    .area-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid var(--sky-600);
+      box-shadow: 0 3px 10px rgba(2, 132, 199, 0.35);
+      cursor: pointer;
+    }
+
+    .range-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    /* Быстрые чипы площади */
+    .quick-chips {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .chip-btn {
+      padding: 7px 4px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid var(--slate-200);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-body);
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--sky-200);
+      color: var(--sky-700);
+    }
+
+    .chip-btn.active {
+      background: var(--sky-600);
+      border-color: var(--sky-600);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+    }
+
+    /* Блок санузлов — на всю ширину без прижатия к краю */
+    .stepper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 5px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid var(--slate-200);
+    }
+
+    .stepper-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      color: var(--sky-700);
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .stepper-btn:hover {
+      background: var(--sky-100);
+    }
+
+    .stepper-btn:active {
+      transform: scale(0.92);
+    }
+
+    .stepper-val {
+      flex: 1 1 auto;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .stepper-val strong {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .stepper-note {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* Доп. услуги — круглые капсулы */
+    .addons-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 8px;
+    }
+
+    .addon-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px solid var(--slate-200);
+      cursor: pointer;
+      transition: all 0.18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .addon-label:hover {
+      border-color: var(--sky-200);
+      background: #ffffff;
+    }
+
+    .addon-label.checked {
+      background: var(--sky-50);
+      border-color: var(--sky-500);
+    }
+
+    .addon-checkbox {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 2px solid #94a3b8;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: transparent;
+      font-size: 12px;
+      font-weight: 800;
+      transition: all 0.15s ease;
+    }
+
+    .addon-label.checked .addon-checkbox {
+      background: var(--sky-600);
+      border-color: var(--sky-600);
+      color: #ffffff;
+    }
+
+    .addon-native {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      pointer-events: none;
+    }
+
+    .addon-name {
+      flex: 1 1 auto;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.25;
+      min-width: 0;
+    }
+
+    .addon-price {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--sky-700);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Поле района/даты */
+    .text-input {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--slate-200);
+      background: rgba(255, 255, 255, 0.94);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .text-input::placeholder {
+      color: #64748b;
+    }
+
+    .text-input:focus {
+      border-color: var(--sky-500);
+      box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.16);
+    }
+
+    /* Правая колонка: тёмная карточка итога + «Что входит в уборку» */
+    .summary-side {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .summary-card {
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .summary-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #bae6fd;
+    }
+
+    .summary-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .summary-prefix {
+      font-size: 15px;
+      font-weight: 600;
+      color: #e0f2fe;
+    }
+
+    .summary-amount {
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+    }
+
+    .summary-currency {
+      font-size: 22px;
+      font-weight: 800;
+      color: #7dd3fc;
+    }
+
+    .min-order-note {
+      margin-top: 8px;
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: rgba(251, 191, 36, 0.18);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .summary-details {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 12.5px;
+    }
+
+    .summary-key {
+      color: #cbd5e1;
+      flex-shrink: 0;
+    }
+
+    .summary-val {
+      color: #ffffff;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn-wa-lg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 800;
+      box-shadow: 0 10px 24px rgba(16, 185, 129, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+      transition: transform 0.15s ease, filter 0.2s ease;
+    }
+
+    .btn-wa-lg:active {
+      transform: scale(0.98);
+    }
+
+    .btn-wa-lg:hover {
+      filter: brightness(1.05);
+    }
+
+    .btn-copy-ghost {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #f0f9ff;
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: background-color 0.18s ease, transform 0.15s ease;
+    }
+
+    .btn-copy-ghost:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-copy-ghost:active {
+      transform: scale(0.98);
+    }
+
+    .summary-footnote {
+      font-size: 11px;
+      text-align: center;
+      color: #bae6fd;
+      line-height: 1.35;
+    }
+
+    /* Динамическая карточка: Что входит в уборку */
+    .included-card {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .included-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .included-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .included-time-pill {
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      background: var(--sky-100);
+      border: 1px solid var(--sky-200);
+      color: var(--sky-700);
+      font-size: 11.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .included-meta {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .included-meta-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--emerald-500);
+      flex-shrink: 0;
+    }
+
+    .included-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .included-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 12.5px;
+      line-height: 1.38;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    .included-check {
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: var(--emerald-50);
+      border: 1px solid var(--emerald-200);
+      color: var(--emerald-600);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .trust-mini-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(203, 213, 225, 0.55);
+    }
+
+    .trust-mini-pill {
+      padding: 5px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(248, 250, 252, 0.94);
+      border: 1px solid rgba(203, 213, 225, 0.72);
+      color: var(--text-body);
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* =====================================================================
+       7. ВКЛАДКА 2: УСЛУГИ
+       ===================================================================== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+
+    .service-card {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .service-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+      color: var(--sky-700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .service-icon.green {
+      background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+      color: var(--emerald-700);
+    }
+
+    .service-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .service-desc {
+      margin: 5px 0 0;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--text-body);
+    }
+
+    .service-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(203, 213, 225, 0.55);
+    }
+
+    .service-price {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--sky-700);
+      white-space: nowrap;
+    }
+
+    .btn-pill-action {
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--sky-600);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+      transition: transform 0.15s ease, background-color 0.18s ease;
+    }
+
+    .btn-pill-action:hover {
+      background: var(--sky-700);
+    }
+
+    .btn-pill-action:active {
+      transform: scale(0.95);
+    }
+
+    /* =====================================================================
+       8. ВКЛАДКА 3: СЛАЙДЕР ДО/ПОСЛЕ И ОТЗЫВЫ
+       ===================================================================== */
+    .showcase-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .ba-card {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .demo-tag {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .ba-stage {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      border-radius: 22px;
+      overflow: hidden;
+      background: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+    }
+
+    .ba-layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .ba-before-layer {
+      width: 100%;
+      z-index: 1;
+    }
+
+    .ba-after-layer {
+      width: 50%;
+      z-index: 2;
+      border-right: 3px solid #ffffff;
+      box-shadow: 2px 0 12px rgba(15, 23, 42, 0.25);
+    }
+
+    .ba-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+    }
+
+    .ba-badge {
+      position: absolute;
+      top: 12px;
+      z-index: 4;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 11px;
+      font-weight: 800;
+      color: #ffffff;
+      pointer-events: none;
+    }
+
+    .ba-badge-before {
+      right: 12px;
+      background: rgba(15, 23, 42, 0.78);
+    }
+
+    .ba-badge-after {
+      left: 12px;
+      background: rgba(5, 150, 105, 0.90);
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--sky-700);
+      font-size: 15px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.30);
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .ba-range-input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 6;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .ba-caption {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin: 0;
+      text-align: center;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+
+    .review-card {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .review-stars {
+      color: #f59e0b;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-body);
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .review-name {
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .review-meta {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.90);
+      border: 1.5px solid var(--slate-200);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+      transition: all 0.18s ease;
+    }
+
+    .social-pill:hover {
+      border-color: var(--sky-300, #7dd3fc);
+      background: #ffffff;
+      color: var(--sky-700);
+    }
+
+    /* =====================================================================
+       9. ВКЛАДКА 4: FAQ И РАЙОНЫ АЛМАТЫ
+       ===================================================================== */
+    .faq-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 15px 18px;
+      text-align: left;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+
+    .faq-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      color: var(--sky-700);
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--sky-600);
+      border-color: var(--sky-600);
+      color: #ffffff;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 18px 16px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-body);
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .districts-card {
+      margin-top: 14px;
+      padding: 16px 18px;
+    }
+
+    .districts-title {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .districts-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .district-pill {
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.90);
+      border: 1px solid var(--slate-200);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    /* =====================================================================
+       10. ФУТЕР
+       ===================================================================== */
+    .site-footer {
+      position: relative;
+      z-index: 2;
+      margin-top: 22px;
+      padding: 18px 0 98px;
+      border-top: 1px solid rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.65);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+      text-align: center;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-align: left;
+    }
+
+    .footer-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #0f172a;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);
+    }
+
+    .footer-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .footer-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-phone-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid var(--slate-200);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    }
+
+    /* =====================================================================
+       11. ПАРЯЩАЯ МОБИЛЬНАЯ КАПСУЛА С ЦЕНОЙ (ЖИДКОЕ СТЕКЛО)
+       ===================================================================== */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      bottom: max(12px, env(safe-area-inset-bottom, 12px));
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 9px 8px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.72);
+      -webkit-backdrop-filter: blur(24px) saturate(185%);
+      backdrop-filter: blur(24px) saturate(185%);
+      border: 1px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+
+    .sticky-price-box {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+      min-width: 0;
+    }
+
+    .sticky-label {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    .sticky-price {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+
+    .sticky-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .sticky-call-btn {
+      padding: 10px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(224, 242, 254, 0.92);
+      border: 1px solid rgba(186, 230, 253, 0.95);
+      color: var(--sky-700);
+      font-size: 12.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: transform 0.15s ease;
+    }
+
+    .sticky-wa-btn {
+      padding: 10px 15px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      box-shadow: 0 5px 14px rgba(16, 185, 129, 0.34);
+      transition: transform 0.15s ease;
+    }
+
+    .sticky-call-btn:active,
+    .sticky-wa-btn:active {
+      transform: scale(0.95);
+    }
+
+    /* Всплывающее уведомление (Toast вместо alert) */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(16px);
+      z-index: 60;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.94);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      max-width: calc(100vw - 28px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* =====================================================================
+       12. АДАПТИВНЫЕ БРЕЙКПОИНТЫ (ПЛАНШЕТЫ И ПК)
+       ===================================================================== */
+    @media (min-width: 520px) {
+      .container {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .label-desktop {
+        display: inline;
+      }
+
+      .label-mobile {
+        display: none;
+      }
+
+      .tab-btn {
+        font-size: 13px;
+        padding: 8px 10px;
+      }
+
+      .addons-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-title {
+        font-size: 32px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 720px) {
+      .area-bath-grid {
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+        align-items: start;
+      }
+
+      .hero-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .hero-copy {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero-stats {
+        flex: 0 0 320px;
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    @media (min-width: 880px) {
+      .desktop-nav,
+      .header-phone {
+        display: inline-flex;
+      }
+
+      .calc-layout {
+        grid-template-columns: minmax(0, 1.45fr) minmax(305px, 1fr);
+        align-items: stretch;
+      }
+
+      .calc-controls {
+        padding: 22px;
+      }
+
+      .included-card {
+        flex: 1 0 auto;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .mobile-sticky-bar {
+        display: none;
+      }
+
+      .site-footer {
+        padding-bottom: 24px;
+      }
+
+      .toast {
+        bottom: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Мягкие размытые сферы на фоне для эффекта жидкого стекла -->
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+  </div>
+
+  <!-- Верхняя плашка с честной пометкой, что это демо -->
+  <div class="demo-banner">
+    Демо-концепт для <strong>Almaty Clean Service</strong> · Цены примерные — подставим ваш реальный прайс и фото работ
+  </div>
+
+  <!-- Шапка сайта с логотипом №3 «Премиум AC» -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#top" class="brand" aria-label="Almaty Clean Service — на главную">
+          <div class="brand-logo">
+            <svg width="40" height="40" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="32" r="32" fill="#0f172a" />
+              <text x="30" y="40" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="-1">AC</text>
+              <path d="M48 14C48.35 16.8 49.6 18.05 52.4 18.4C49.6 18.75 48.35 20 48 22.8C47.65 20 46.4 18.75 43.6 18.4C46.4 18.05 47.65 16.8 48 14Z" fill="#38bdf8" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <div class="brand-title">Almaty <span>Clean</span></div>
+            <div class="brand-sub">Service · Алматы</div>
+          </div>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Разделы сайта">
+          <button type="button" class="nav-pill" data-nav-tab="calc">Калькулятор</button>
+          <button type="button" class="nav-pill" data-nav-tab="services">Услуги</button>
+          <button type="button" class="nav-pill" data-nav-tab="reviews">До/После и отзывы</button>
+          <button type="button" class="nav-pill" data-nav-tab="faq">Вопросы</button>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:+77784058097" class="header-phone" data-track-call="header">+7 778 405 80 97</a>
+          <a href="https://wa.me/77784058097?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D1%83%20%D0%B2%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B." target="_blank" rel="noopener noreferrer" class="btn-wa-sm" data-track-wa="header">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Компактный первый экран -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <div class="hero-badge">
+              <span class="hero-dot" aria-hidden="true"></span>
+              <span>Выезд во все районы Алматы · Без доплат</span>
+            </div>
+            <h1 class="hero-title">Уборка квартир, домов и офисов в <span>Алматы</span> за 1 визит</h1>
+            <p class="hero-sub">
+              Поддерживающая, генеральная, после ремонта, мойка окон и химчистка. Рассчитайте цену за 15 секунд — готовая заявка сразу откроется в WhatsApp.
+            </p>
+          </div>
+
+          <div class="hero-stats" aria-label="Преимущества">
+            <div class="stat-pill">
+              <div class="stat-value">24/7</div>
+              <div class="stat-label">Приём заявок</div>
+            </div>
+            <div class="stat-pill">
+              <div class="stat-value">от 3 ч</div>
+              <div class="stat-label">Время уборки</div>
+            </div>
+            <div class="stat-pill">
+              <div class="stat-value">100%</div>
+              <div class="stat-label">Оплата после</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Стеклянные вкладки (все 4 видны сразу без скролла вбок) -->
+    <div class="tab-bar-wrap">
+      <div class="container">
+        <div class="tab-bar" role="tablist" aria-label="Разделы приложения">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="calc">
+            <span class="label-desktop">Калькулятор</span>
+            <span class="label-mobile">Расчёт</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="services">Услуги</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="reviews">
+            <span class="label-desktop">До/После и отзывы</span>
+            <span class="label-mobile">До/После</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="faq">Вопросы</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- ===============================================================
+           ВКЛАДКА 1: ИНТЕРАКТИВНЫЙ КАЛЬКУЛЯТОР
+           =============================================================== -->
+      <section id="panel-calc" class="tab-panel active-panel" role="tabpanel">
+        <div class="calc-layout">
+          <!-- Левая колонка: параметры -->
+          <div class="glass-card calc-controls">
+            <!-- 1. Тип уборки -->
+            <div class="field-block">
+              <div class="field-head">
+                <div class="field-title">1. Тип уборки</div>
+              </div>
+              <div class="type-grid">
+                <button type="button" class="type-btn selected" data-type="maintenance" data-rate="350" data-label="Поддерживающая уборка">
+                  <span class="type-name">Поддерживающая</span>
+                  <span class="type-rate">от 350 ₸ / м²</span>
+                </button>
+                <button type="button" class="type-btn" data-type="general" data-rate="600" data-label="Генеральная уборка">
+                  <span class="type-name">Генеральная</span>
+                  <span class="type-rate">от 600 ₸ / м²</span>
+                </button>
+                <button type="button" class="type-btn" data-type="postrenovation" data-rate="850" data-label="Уборка после ремонта">
+                  <span class="type-name">После ремонта</span>
+                  <span class="type-rate">от 850 ₸ / м²</span>
+                </button>
+                <button type="button" class="type-btn" data-type="office" data-rate="300" data-label="Уборка офиса">
+                  <span class="type-name">Офис / коммерция</span>
+                  <span class="type-rate">от 300 ₸ / м²</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 2. Площадь и 3. Санузлы -->
+            <div class="area-bath-grid">
+              <div class="field-block">
+                <div class="field-head">
+                  <label for="area-slider" class="field-title">2. Площадь помещения</label>
+                  <span id="area-value" class="field-badge">60 м²</span>
+                </div>
+                <div class="range-wrap">
+                  <input id="area-slider" class="area-slider" type="range" min="20" max="240" step="5" value="60" aria-label="Площадь помещения в квадратных метрах" />
+                  <div class="range-labels">
+                    <span>20 м²</span>
+                    <span>130 м²</span>
+                    <span>240 м²</span>
+                  </div>
+                </div>
+                <div class="quick-chips" aria-label="Быстрый выбор площади">
+                  <button type="button" class="chip-btn" data-area="40">1-к · 40</button>
+                  <button type="button" class="chip-btn active" data-area="60">2-к · 60</button>
+                  <button type="button" class="chip-btn" data-area="85">3-к · 85</button>
+                  <button type="button" class="chip-btn" data-area="140">Дом · 140</button>
+                </div>
+              </div>
+
+              <div class="field-block">
+                <div class="field-head">
+                  <div class="field-title">3. Санузлы</div>
+                  <span class="field-badge">+4 000 ₸ / доп.</span>
+                </div>
+                <div class="stepper">
+                  <button id="bath-minus" type="button" class="stepper-btn" aria-label="Уменьшить количество санузлов">−</button>
+                  <div class="stepper-val"><strong id="bath-value">1</strong> <span id="bath-unit">санузел</span></div>
+                  <button id="bath-plus" type="button" class="stepper-btn" aria-label="Увеличить количество санузлов">+</button>
+                </div>
+                <div class="stepper-note">1-й санузел включён в стоимость</div>
+              </div>
+            </div>
+
+            <!-- 4. Дополнительно -->
+            <div class="field-block">
+              <div class="field-head">
+                <div class="field-title">4. Дополнительно</div>
+              </div>
+              <div class="addons-grid">
+                <label class="addon-label" data-addon-wrap="windows">
+                  <input id="addon-windows" class="addon-native" type="checkbox" data-price="6000" data-name="Мойка окон (стандарт)" />
+                  <span class="addon-checkbox" aria-hidden="true">✓</span>
+                  <span class="addon-name">Мойка окон (стандарт)</span>
+                  <span class="addon-price">+6 000 ₸</span>
+                </label>
+
+                <label class="addon-label" data-addon-wrap="kitchen">
+                  <input id="addon-kitchen" class="addon-native" type="checkbox" data-price="5000" data-name="Духовка / холодильник" />
+                  <span class="addon-checkbox" aria-hidden="true">✓</span>
+                  <span class="addon-name">Духовка / холодильник</span>
+                  <span class="addon-price">+5 000 ₸</span>
+                </label>
+
+                <label class="addon-label" data-addon-wrap="sofa">
+                  <input id="addon-sofa" class="addon-native" type="checkbox" data-price="12000" data-name="Химчистка дивана" />
+                  <span class="addon-checkbox" aria-hidden="true">✓</span>
+                  <span class="addon-name">Химчистка дивана</span>
+                  <span class="addon-price">+12 000 ₸</span>
+                </label>
+
+                <label class="addon-label" data-addon-wrap="balcony">
+                  <input id="addon-balcony" class="addon-native" type="checkbox" data-price="4000" data-name="Балкон / лоджия" />
+                  <span class="addon-checkbox" aria-hidden="true">✓</span>
+                  <span class="addon-name">Балкон / лоджия</span>
+                  <span class="addon-price">+4 000 ₸</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 5. Район или дата -->
+            <div class="field-block">
+              <div class="field-head">
+                <label for="district-input" class="field-title">5. Район Алматы или удобная дата <span>(по желанию)</span></label>
+              </div>
+              <input id="district-input" type="text" class="text-input" placeholder="Например: Бостандыкский, завтра после 14:00" maxlength="100" />
+            </div>
+          </div>
+
+          <!-- Правая колонка: карточка итога + динамический состав уборки -->
+          <div class="summary-side">
+            <div class="glass-dark summary-card">
+              <div>
+                <div class="summary-label">Ориентировочная стоимость</div>
+                <div class="summary-price-row">
+                  <span class="summary-prefix">от</span>
+                  <span id="total-price" class="summary-amount">21 000</span>
+                  <span class="summary-currency">₸</span>
+                </div>
+                <div id="min-order-note" class="min-order-note hidden">
+                  Применена минимальная сумма выезда — 10 000 ₸
+                </div>
+
+                <div class="summary-details">
+                  <div class="summary-row">
+                    <span class="summary-key">Услуга:</span>
+                    <span id="summary-type" class="summary-val">Поддерживающая уборка</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="summary-key">Площадь:</span>
+                    <span id="summary-area" class="summary-val">60 м²</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="summary-key">Санузлов:</span>
+                    <span id="summary-baths" class="summary-val">1</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="summary-key">Доп. услуги:</span>
+                    <span id="summary-addons" class="summary-val">Нет</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="summary-actions">
+                <a id="whatsapp-order-btn" href="https://wa.me/77784058097" target="_blank" rel="noopener noreferrer" class="btn-wa-lg" data-track-wa="calculator">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  <span>Отправить расчёт в WhatsApp</span>
+                </a>
+                <button id="copy-calc-btn" type="button" class="btn-copy-ghost">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Скопировать текст расчёта</span>
+                </button>
+                <div class="summary-footnote">Откроется чат с +7 778 405 80 97 с готовым текстом</div>
+              </div>
+            </div>
+
+            <!-- Динамическая карточка: что входит в выбранный тип уборки -->
+            <div class="glass-card included-card">
+              <div>
+                <div class="included-head">
+                  <div class="included-title">Что входит в уборку</div>
+                  <span id="calc-duration" class="included-time-pill">~2–3 ч</span>
+                </div>
+                <div class="included-meta">
+                  <span class="included-meta-dot" aria-hidden="true"></span>
+                  <span id="calc-cleaners">Бригада: 1–2 клинера со своим инвентарём</span>
+                </div>
+              </div>
+
+              <ul id="included-list" class="included-list">
+                <li class="included-item">
+                  <span class="included-check" aria-hidden="true">✓</span>
+                  <span>Влажная уборка полов и плинтусов</span>
+                </li>
+                <li class="included-item">
+                  <span class="included-check" aria-hidden="true">✓</span>
+                  <span>Пыль со всех открытых поверхностей</span>
+                </li>
+                <li class="included-item">
+                  <span class="included-check" aria-hidden="true">✓</span>
+                  <span>Сантехника, раковина и зеркала</span>
+                </li>
+                <li class="included-item">
+                  <span class="included-check" aria-hidden="true">✓</span>
+                  <span>Кухня снаружи и вынос мусора</span>
+                </li>
+              </ul>
+
+              <div class="trust-mini-row">
+                <span class="trust-mini-pill">Kaspi / наличные</span>
+                <span class="trust-mini-pill">Без предоплаты</span>
+                <span class="trust-mini-pill">Гарантия чистоты</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           ВКЛАДКА 2: КАТАЛОГ УСЛУГ
+           =============================================================== -->
+      <section id="panel-services" class="tab-panel" role="tabpanel">
+        <div class="services-grid">
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10.5L12 3l9 7.5"></path>
+                  <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"></path>
+                </svg>
+              </div>
+              <div>
+                <h2 class="service-title">Поддерживающая уборка</h2>
+                <p class="service-desc">Регулярное освежение квартиры: полы, пыль, санузлы, кухня снаружи и вынос мусора.</p>
+              </div>
+            </div>
+            <div class="service-foot">
+              <span class="service-price">от 350 ₸ / м²</span>
+              <button type="button" class="btn-pill-action" data-select-type="maintenance">Посчитать →</button>
+            </div>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <div class="service-icon green" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"></path>
+                </svg>
+              </div>
+              <div>
+                <h2 class="service-title">Генеральная уборка</h2>
+                <p class="service-desc">Глубокая чистка кухни от жира, ванной от налёта, дверей, шкафов, плинтусов и труднодоступных мест.</p>
+              </div>
+            </div>
+            <div class="service-foot">
+              <span class="service-price">от 600 ₸ / м²</span>
+              <button type="button" class="btn-pill-action" data-select-type="general">Посчитать →</button>
+            </div>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div>
+                <h2 class="service-title">После ремонта</h2>
+                <p class="service-desc">Удаляем строительную пыль со стен и полов, следы краски, шпаклёвки, клея и защитного скотча.</p>
+              </div>
+            </div>
+            <div class="service-foot">
+              <span class="service-price">от 850 ₸ / м²</span>
+              <button type="button" class="btn-pill-action" data-select-type="postrenovation">Посчитать →</button>
+            </div>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <div class="service-icon green" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                  <path d="M9 22v-4h6v4"></path>
+                  <path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"></path>
+                </svg>
+              </div>
+              <div>
+                <h2 class="service-title">Офисы и коммерция</h2>
+                <p class="service-desc">Разовый и регулярный клининг офисов, салонов и студий в удобное нерабочее время.</p>
+              </div>
+            </div>
+            <div class="service-foot">
+              <span class="service-price">от 300 ₸ / м²</span>
+              <button type="button" class="btn-pill-action" data-select-type="office">Посчитать →</button>
+            </div>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="M3 12h18M12 3v18"></path>
+                </svg>
+              </div>
+              <div>
+                <h2 class="service-title">Мойка окон и балконов</h2>
+                <p class="service-desc">Чистим стёкла без разводов, рамы, москитные сетки, откосы и подоконники с обеих сторон.</p>
+              </div>
+            </div>
+            <div class="service-foot">
+              <span class="service-price">от 6 000 ₸</span>
+              <button type="button" class="btn-pill-action" data-add-addon="addon-windows">Добавить →</button>
+            </div>
+          </article>
+
+          <article class="glass-card service-card">
+            <div class="service-top">
+              <div class="service-icon green" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"></path>
+                  <path d="M2 14a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3H2v-3z"></path>
+                  <path d="M5 17v2M19 17v2"></path>
+                </svg>
+              </div>
+              <div>
+                <h2 class="service-title">Химчистка диванов</h2>
+                <p class="service-desc">Глубокая экстракторная чистка мягкой мебели от пятен, пыли и запахов безопасными средствами.</p>
+              </div>
+            </div>
+            <div class="service-foot">
+              <span class="service-price">от 12 000 ₸</span>
+              <button type="button" class="btn-pill-action" data-add-addon="addon-sofa">Добавить →</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           ВКЛАДКА 3: СЛАЙДЕР «ДО / ПОСЛЕ» И ОТЗЫВЫ
+           =============================================================== -->
+      <section id="panel-reviews" class="tab-panel" role="tabpanel">
+        <div class="showcase-stack">
+          <div class="glass-card ba-card">
+            <div class="section-head">
+              <h2 class="section-title">Сравнение «До / После»</h2>
+              <span class="demo-tag">Демо-иллюстрация · вставим ваши фото</span>
+            </div>
+
+            <div id="ba-stage" class="ba-stage">
+              <!-- Слой «ДО» (правая часть) -->
+              <div class="ba-layer ba-before-layer">
+                <svg class="ba-svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="800" height="450" fill="#d6d3d1" />
+                  <rect x="0" y="0" width="800" height="295" fill="#d4cfc7" />
+                  <!-- Окно мутное -->
+                  <rect x="440" y="50" width="290" height="190" rx="8" fill="#94a3b8" stroke="#78716c" stroke-width="10" />
+                  <path d="M440 190L530 120L610 175L670 115L730 175V240H440Z" fill="#7c8798" opacity="0.7" />
+                  <line x1="585" y1="50" x2="585" y2="240" stroke="#78716c" stroke-width="8" />
+                  <line x1="440" y1="145" x2="730" y2="145" stroke="#78716c" stroke-width="8" />
+                  <!-- Разводы на стекле -->
+                  <ellipse cx="520" cy="110" rx="44" ry="22" fill="#cbd5e1" opacity="0.45" />
+                  <ellipse cx="660" cy="180" rx="50" ry="25" fill="#cbd5e1" opacity="0.4" />
+                  <!-- Пол пыльный -->
+                  <rect x="0" y="295" width="800" height="155" fill="#a89886" />
+                  <line x1="0" y1="335" x2="800" y2="335" stroke="#8f8070" stroke-width="2" />
+                  <line x1="0" y1="385" x2="800" y2="385" stroke="#8f8070" stroke-width="2" />
+                  <!-- Пятна и пыль -->
+                  <ellipse cx="260" cy="365" rx="68" ry="18" fill="#786655" opacity="0.52" />
+                  <ellipse cx="540" cy="390" rx="84" ry="20" fill="#6b5a4a" opacity="0.48" />
+                  <circle cx="160" cy="340" r="8" fill="#78716c" opacity="0.55" />
+                  <circle cx="380" cy="405" r="10" fill="#57534e" opacity="0.45" />
+                  <circle cx="640" cy="350" r="7" fill="#78716c" opacity="0.5" />
+                  <!-- Диван потускневший -->
+                  <rect x="80" y="205" width="280" height="110" rx="22" fill="#8b8279" />
+                  <rect x="98" y="170" width="244" height="58" rx="16" fill="#9c938a" />
+                  <rect x="65" y="220" width="38" height="95" rx="14" fill="#78716c" />
+                  <rect x="337" y="220" width="38" height="95" rx="14" fill="#78716c" />
+                  <ellipse cx="190" cy="260" rx="34" ry="12" fill="#5f554b" opacity="0.6" />
+                  <ellipse cx="280" cy="272" rx="26" ry="10" fill="#5f554b" opacity="0.55" />
+                </svg>
+              </div>
+
+              <!-- Слой «ПОСЛЕ» (левая часть) -->
+              <div id="ba-after-layer" class="ba-layer ba-after-layer">
+                <svg id="ba-after-svg" class="ba-svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="cleanSky" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#38bdf8" />
+                      <stop offset="100%" stop-color="#bae6fd" />
+                    </linearGradient>
+                    <linearGradient id="cleanFloor" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#f1f5f9" />
+                      <stop offset="100%" stop-color="#dbeafe" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="800" height="295" fill="#f8fafc" />
+                  <!-- Чистейшее окно с видом на горы Алматы -->
+                  <rect x="440" y="50" width="290" height="190" rx="8" fill="url(#cleanSky)" stroke="#ffffff" stroke-width="10" />
+                  <path d="M440 200L525 110L605 170L668 102L730 170V240H440Z" fill="#0284c7" opacity="0.32" />
+                  <path d="M510 126L525 110L540 128L528 123L520 129Z" fill="#ffffff" />
+                  <path d="M652 120L668 102L684 121L671 116L663 122Z" fill="#ffffff" />
+                  <line x1="585" y1="50" x2="585" y2="240" stroke="#ffffff" stroke-width="8" />
+                  <line x1="440" y1="145" x2="730" y2="145" stroke="#ffffff" stroke-width="8" />
+                  <!-- Сверкающий пол -->
+                  <rect x="0" y="295" width="800" height="155" fill="url(#cleanFloor)" />
+                  <line x1="0" y1="335" x2="800" y2="335" stroke="#cbd5e1" stroke-width="1.5" />
+                  <line x1="0" y1="385" x2="800" y2="385" stroke="#cbd5e1" stroke-width="1.5" />
+                  <!-- Солнечные блики чистоты -->
+                  <polygon points="460,295 620,295 540,450 380,450" fill="#ffffff" opacity="0.52" />
+                  <!-- Свежий светлый диван -->
+                  <rect x="80" y="205" width="280" height="110" rx="22" fill="#e0f2fe" />
+                  <rect x="98" y="170" width="244" height="58" rx="16" fill="#bae6fd" />
+                  <rect x="65" y="220" width="38" height="95" rx="14" fill="#7dd3fc" />
+                  <rect x="337" y="220" width="38" height="95" rx="14" fill="#7dd3fc" />
+                  <!-- Искры чистоты -->
+                  <path d="M225 120L229 136L245 140L229 144L225 160L221 144L205 140L221 136Z" fill="#0ea5e9" />
+                  <path d="M350 355L353 367L365 370L353 373L350 385L347 373L335 370L347 367Z" fill="#10b981" />
+                  <path d="M620 92L623 102L633 105L623 108L620 118L617 108L607 105L617 102Z" fill="#ffffff" />
+                </svg>
+              </div>
+
+              <span class="ba-badge ba-badge-after">После</span>
+              <span class="ba-badge ba-badge-before">До</span>
+              <div id="ba-handle" class="ba-handle" aria-hidden="true">↔</div>
+              <input id="ba-range" class="ba-range-input" type="range" min="5" max="95" value="50" aria-label="Сравнение до и после уборки" />
+            </div>
+
+            <p class="ba-caption">Потяните ползунок влево или вправо — сюда при запуске встанут ваши реальные фотографии работ</p>
+          </div>
+
+          <!-- Примеры отзывов -->
+          <div class="reviews-grid">
+            <article class="glass-card review-card">
+              <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-text">«Заказывали генеральную после квартирантов — отмыли кухню и духовку до блеска. Всё чётко по времени и без доплат.»</p>
+              <div class="review-author">
+                <span class="review-name">Айгерим М.</span>
+                <span class="review-meta">Бостандыкский · пример</span>
+              </div>
+            </article>
+
+            <article class="glass-card review-card">
+              <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-text">«Уборка после ремонта на 85 м²: ребята приехали со своими пылесосами, убрали всю белую пыль и следы скотча с окон.»</p>
+              <div class="review-author">
+                <span class="review-name">Дмитрий К.</span>
+                <span class="review-meta">Медеуский · пример</span>
+              </div>
+            </article>
+
+            <article class="glass-card review-card">
+              <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-text">«Удобно, что цену сразу посчитала на сайте и отправила в WhatsApp — через 5 минут подтвердили выезд на следующий день.»</p>
+              <div class="review-author">
+                <span class="review-name">Асель Т.</span>
+                <span class="review-meta">Алмалинский · пример</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="social-row">
+            <button type="button" class="social-pill" data-placeholder-link="2ГИС">
+              <span>★</span>
+              <span>Отзывы в 2ГИС</span>
+            </button>
+            <button type="button" class="social-pill" data-placeholder-link="Instagram">
+              <span>◎</span>
+              <span>Работы в Instagram</span>
+            </button>
+            <button type="button" class="social-pill" data-placeholder-link="TikTok">
+              <span>♪</span>
+              <span>Видео в TikTok</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           ВКЛАДКА 4: ЧАСТЫЕ ВОПРОСЫ (FAQ) И РАЙОНЫ АЛМАТЫ
+           =============================================================== -->
+      <section id="panel-faq" class="tab-panel" role="tabpanel">
+        <div class="faq-stack">
+          <div class="glass-card faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Нужно ли покупать моющие средства и пылесос?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Нет — клинеры приезжают полностью укомплектованными: профессиональная химия, салфетки, стремянка и пылесос. От вас нужен только доступ к воде и розетке.
+            </div>
+          </div>
+
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Как проходит оплата? Есть ли предоплата?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Оплата производится на 100% после того, как вы проверите и примете результат. Доступна оплата через Kaspi или наличными.
+            </div>
+          </div>
+
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Может ли цена вырасти после приезда бригады?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Итоговая стоимость согласуется заранее в WhatsApp с учётом площади и состояния объекта и фиксируется до начала работ — никаких неожиданных доплат.
+            </div>
+          </div>
+
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Сколько длится уборка?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Поддерживающая уборка занимает обычно 2–3 часа, генеральная — 4–6 часов, после ремонта — от 5 часов в зависимости от площади. Точный прогноз виден прямо в калькуляторе.
+            </div>
+          </div>
+
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Безопасна ли химия для детей и домашних животных?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              Используются сертифицированные гипоаллергенные средства, которые полностью смываются водой и не оставляют резкого запаха.
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card districts-card">
+          <h2 class="districts-title">Выезжаем во все 8 районов Алматы</h2>
+          <div class="districts-list">
+            <span class="district-pill">Алмалинский</span>
+            <span class="district-pill">Бостандыкский</span>
+            <span class="district-pill">Медеуский</span>
+            <span class="district-pill">Ауэзовский</span>
+            <span class="district-pill">Алатауский</span>
+            <span class="district-pill">Жетысуский</span>
+            <span class="district-pill">Турксибский</span>
+            <span class="district-pill">Наурызбайский</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Футер с логотипом №3 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="32" r="32" fill="#0f172a" />
+              <text x="30" y="40" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="-1">AC</text>
+              <path d="M48 14C48.35 16.8 49.6 18.05 52.4 18.4C49.6 18.75 48.35 20 48 22.8C47.65 20 46.4 18.75 43.6 18.4C46.4 18.05 47.65 16.8 48 14Z" fill="#38bdf8" />
+            </svg>
+          </div>
+          <div>
+            <div class="footer-title">Almaty Clean Service</div>
+            <div class="footer-sub">Клининг в Алматы · Без скрытых доплат</div>
+          </div>
+        </div>
+
+        <div class="footer-actions">
+          <a href="tel:+77784058097" class="btn-phone-pill" data-track-call="footer">+7 778 405 80 97</a>
+          <a id="footer-wa-btn" href="https://wa.me/77784058097" target="_blank" rel="noopener noreferrer" class="btn-wa-sm" data-track-wa="footer">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Парящая мобильная капсула с живой ценой (полупрозрачное жидкое стекло) -->
+  <div class="mobile-sticky-bar" aria-label="Быстрый заказ">
+    <div class="sticky-price-box">
+      <span class="sticky-label">Расчёт от</span>
+      <span id="sticky-total-price" class="sticky-price">21 000 ₸</span>
+    </div>
+    <div class="sticky-actions">
+      <a href="tel:+77784058097" class="sticky-call-btn" data-track-call="sticky">Позвонить</a>
+      <a id="sticky-wa-btn" href="https://wa.me/77784058097" target="_blank" rel="noopener noreferrer" class="sticky-wa-btn" data-track-wa="sticky">WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- Ненавязчивое уведомление (замена alert) -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var PHONE_NUMBER = '77784058097';
+      var MIN_ORDER_PRICE = 10000;
+      var EXTRA_BATH_PRICE = 4000;
+      var STORAGE_KEY = 'almaty_clean_analytics_v1';
+
+      var currentType = 'maintenance';
+      var currentRate = 350;
+      var currentLabel = 'Поддерживающая уборка';
+      var bathCount = 1;
+      var lastOrderMessage = '';
+      var toastTimer = null;
+
+      var SERVICE_INCLUDED = {
+        maintenance: [
+          'Влажная уборка полов и плинтусов',
+          'Пыль со всех открытых поверхностей',
+          'Сантехника, раковина и зеркала',
+          'Кухня снаружи и вынос мусора'
+        ],
+        general: [
+          'Удаление жира и налёта на кухне и в ванной',
+          'Шкафы, двери, ручки и выключатели',
+          'Плинтусы, батареи и труднодоступные зоны',
+          'Дезинфекция санузлов и мойка зеркал'
+        ],
+        postrenovation: [
+          'Обеспыливание стен, потолков и полов',
+          'Следы краски, шпаклёвки и скотча',
+          'Мойка оконных рам и подоконников от пыли',
+          'Финишная влажная уборка всех комнат'
+        ],
+        office: [
+          'Рабочие столы, оргтехника и перегородки',
+          'Сухая и влажная уборка полов и ковров',
+          'Санузлы и мини-кухня (кофе-зона)',
+          'Вынос мусора и замена пакетов'
+        ]
+      };
+
+      /* Безопасный слой аналитики (готов к подключению GA4 / Яндекс Метрики) */
+      window.dataLayer = window.dataLayer || [];
+      window.AlmatyCleanAnalytics = {
+        track: function (eventName, payload) {
+          try {
+            window.dataLayer.push({
+              event: eventName,
+              data: payload || {},
+              ts: new Date().getTime()
+            });
+            var raw = window.localStorage.getItem(STORAGE_KEY);
+            var stats = raw ? JSON.parse(raw) : {};
+            stats[eventName] = (stats[eventName] || 0) + 1;
+            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
+          } catch (err) {
+            /* В приватном режиме или sandboxed WebView игнорируем ошибки хранилища */
+          }
+        },
+        getStats: function () {
+          try {
+            var raw = window.localStorage.getItem(STORAGE_KEY);
+            return raw ? JSON.parse(raw) : {};
+          } catch (err) {
+            return {};
+          }
+        }
+      };
+
+      function formatNumber(num) {
+        return String(Math.round(num)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+      }
+
+      function getBathWord(n) {
+        if (n === 1) return 'санузел';
+        if (n >= 2 && n <= 4) return 'санузла';
+        return 'санузлов';
+      }
+
+      var toastEl = document.getElementById('toast');
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add('show');
+        if (toastTimer) {
+          window.clearTimeout(toastTimer);
+        }
+        toastTimer = window.setTimeout(function () {
+          toastEl.classList.remove('show');
+        }, 2500);
+      }
+
+      function copyTextSafe(text) {
+        var success = false;
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, text.length);
+          success = document.execCommand('copy');
+          document.body.removeChild(ta);
+        } catch (err) {
+          success = false;
+        }
+        return success;
+      }
+
+      /* Переключение вкладок */
+      var tabButtons = document.querySelectorAll('.tab-btn');
+      var navButtons = document.querySelectorAll('[data-nav-tab]');
+      var tabPanels = document.querySelectorAll('.tab-panel');
+
+      function switchTab(tabKey, shouldScroll) {
+        var i;
+        for (i = 0; i < tabButtons.length; i++) {
+          var isTarget = tabButtons[i].getAttribute('data-tab') === tabKey;
+          if (isTarget) {
+            tabButtons[i].classList.add('active');
+            tabButtons[i].setAttribute('aria-selected', 'true');
+          } else {
+            tabButtons[i].classList.remove('active');
+            tabButtons[i].setAttribute('aria-selected', 'false');
+          }
+        }
+        for (i = 0; i < tabPanels.length; i++) {
+          if (tabPanels[i].id === 'panel-' + tabKey) {
+            tabPanels[i].classList.add('active-panel');
+          } else {
+            tabPanels[i].classList.remove('active-panel');
+          }
+        }
+        if (tabKey === 'reviews') {
+          syncBeforeAfterSize();
+        }
+        if (shouldScroll) {
+          var bar = document.querySelector('.tab-bar-wrap');
+          if (bar && bar.scrollIntoView) {
+            bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+        window.AlmatyCleanAnalytics.track('tab_view', { tab: tabKey });
+      }
+
+      var idx;
+      for (idx = 0; idx < tabButtons.length; idx++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            switchTab(btn.getAttribute('data-tab'), false);
+          });
+        })(tabButtons[idx]);
+      }
+
+      for (idx = 0; idx < navButtons.length; idx++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            switchTab(btn.getAttribute('data-nav-tab'), true);
+          });
+        })(navButtons[idx]);
+      }
+
+      /* Элементы калькулятора */
+      var typeButtons = document.querySelectorAll('.type-btn');
+      var areaSlider = document.getElementById('area-slider');
+      var areaValueEl = document.getElementById('area-value');
+      var chipButtons = document.querySelectorAll('.chip-btn');
+      var bathMinusBtn = document.getElementById('bath-minus');
+      var bathPlusBtn = document.getElementById('bath-plus');
+      var bathValueEl = document.getElementById('bath-value');
+      var bathUnitEl = document.getElementById('bath-unit');
+      var addonInputs = document.querySelectorAll('.addon-native');
+      var districtInput = document.getElementById('district-input');
+
+      var totalPriceEl = document.getElementById('total-price');
+      var stickyTotalPriceEl = document.getElementById('sticky-total-price');
+      var minOrderNoteEl = document.getElementById('min-order-note');
+      var summaryTypeEl = document.getElementById('summary-type');
+      var summaryAreaEl = document.getElementById('summary-area');
+      var summaryBathsEl = document.getElementById('summary-baths');
+      var summaryAddonsEl = document.getElementById('summary-addons');
+      var calcDurationEl = document.getElementById('calc-duration');
+      var calcCleanersEl = document.getElementById('calc-cleaners');
+      var includedListEl = document.getElementById('included-list');
+
+      var waOrderBtn = document.getElementById('whatsapp-order-btn');
+      var stickyWaBtn = document.getElementById('sticky-wa-btn');
+      var footerWaBtn = document.getElementById('footer-wa-btn');
+      var copyCalcBtn = document.getElementById('copy-calc-btn');
+
+      function updateSliderTrack(area) {
+        if (!areaSlider) return;
+        var min = Number(areaSlider.min) || 20;
+        var max = Number(areaSlider.max) || 240;
+        var pct = ((area - min) / (max - min)) * 100;
+        if (pct < 0) pct = 0;
+        if (pct > 100) pct = 100;
+        areaSlider.style.background = 'linear-gradient(90deg, #0284c7 ' + pct + '%, #cbd5e1 ' + pct + '%)';
+      }
+
+      function syncAreaChips(area) {
+        for (var i = 0; i < chipButtons.length; i++) {
+          var chipArea = Number(chipButtons[i].getAttribute('data-area'));
+          if (chipArea === area) {
+            chipButtons[i].classList.add('active');
+          } else {
+            chipButtons[i].classList.remove('active');
+          }
+        }
+      }
+
+      function syncAddonVisuals() {
+        for (var i = 0; i < addonInputs.length; i++) {
+          var input = addonInputs[i];
+          var label = input.parentNode;
+          if (label && label.classList) {
+            if (input.checked) {
+              label.classList.add('checked');
+            } else {
+              label.classList.remove('checked');
+            }
+          }
+        }
+      }
+
+      function updateIncludedCard(area, addonsCount) {
+        var baseHours = 2.5;
+        if (currentType === 'general') baseHours = 4.0;
+        else if (currentType === 'postrenovation') baseHours = 5.0;
+
+        var rawHours = baseHours + Math.max(0, area - 60) * 0.018 + Math.max(0, bathCount - 1) * 0.4 + addonsCount * 0.45;
+        var minH = Math.max(2, Math.min(8, Math.floor(rawHours)));
+        var maxH = Math.min(10, minH + 1);
+
+        var cleanersText = '1–2 клинера';
+        if (currentType === 'maintenance' || currentType === 'office') {
+          if (area <= 50 && addonsCount <= 1) cleanersText = '1 клинер';
+          else if (area <= 110) cleanersText = '1–2 клинера';
+          else if (area <= 170) cleanersText = '2–3 клинера';
+          else cleanersText = '3–4 клинера';
+        } else {
+          if (area <= 65) cleanersText = '2 клинера';
+          else if (area <= 125) cleanersText = '2–3 клинера';
+          else cleanersText = '3–4 клинера';
+        }
+
+        if (calcDurationEl) calcDurationEl.textContent = '~' + minH + '–' + maxH + ' ч';
+        if (calcCleanersEl) calcCleanersEl.textContent = 'Бригада: ' + cleanersText + ' со своим инвентарём';
+
+        if (includedListEl) {
+          var items = SERVICE_INCLUDED[currentType] || SERVICE_INCLUDED.maintenance;
+          while (includedListEl.firstChild) {
+            includedListEl.removeChild(includedListEl.firstChild);
+          }
+          for (var j = 0; j < items.length; j++) {
+            var li = document.createElement('li');
+            li.className = 'included-item';
+            var check = document.createElement('span');
+            check.className = 'included-check';
+            check.setAttribute('aria-hidden', 'true');
+            check.textContent = '✓';
+            var text = document.createElement('span');
+            text.textContent = items[j];
+            li.appendChild(check);
+            li.appendChild(text);
+            includedListEl.appendChild(li);
+          }
+        }
+      }
+
+      function updateCalculator(trackEvent) {
+        var area = areaSlider ? Number(areaSlider.value) : 60;
+        if (isNaN(area) || area < 20) area = 20;
+        if (area > 240) area = 240;
+
+        var rawTotal = area * currentRate + Math.max(0, bathCount - 1) * EXTRA_BATH_PRICE;
+        var checkedAddons = [];
+        for (var i = 0; i < addonInputs.length; i++) {
+          if (addonInputs[i].checked) {
+            var price = Number(addonInputs[i].getAttribute('data-price')) || 0;
+            rawTotal += price;
+            checkedAddons.push(addonInputs[i].getAttribute('data-name') || 'Доп. услуга');
+          }
+        }
+
+        var belowMin = rawTotal < MIN_ORDER_PRICE;
+        var finalTotal = belowMin ? MIN_ORDER_PRICE : rawTotal;
+        var formatted = formatNumber(finalTotal);
+
+        if (areaValueEl) areaValueEl.textContent = area + ' м²';
+        if (bathValueEl) bathValueEl.textContent = String(bathCount);
+        if (bathUnitEl) bathUnitEl.textContent = getBathWord(bathCount);
+        if (totalPriceEl) totalPriceEl.textContent = formatted;
+        if (stickyTotalPriceEl) stickyTotalPriceEl.textContent = formatted + ' ₸';
+
+        if (minOrderNoteEl) {
+          if (belowMin) minOrderNoteEl.classList.remove('hidden');
+          else minOrderNoteEl.classList.add('hidden');
+        }
+
+        if (summaryTypeEl) summaryTypeEl.textContent = currentLabel;
+        if (summaryAreaEl) summaryAreaEl.textContent = area + ' м²';
+        if (summaryBathsEl) summaryBathsEl.textContent = String(bathCount);
+        if (summaryAddonsEl) {
+          summaryAddonsEl.textContent = checkedAddons.length ? checkedAddons.join(', ') : 'Нет';
+        }
+
+        updateSliderTrack(area);
+        syncAreaChips(area);
+        syncAddonVisuals();
+        updateIncludedCard(area, checkedAddons.length);
+
+        var district = districtInput ? districtInput.value.trim() : '';
+        var lines = [
+          'Здравствуйте! Хочу рассчитать уборку в Almaty Clean Service:',
+          '• Услуга: ' + currentLabel,
+          '• Площадь: ' + area + ' м²',
+          '• Санузлов: ' + bathCount,
+          '• Дополнительно: ' + (checkedAddons.length ? checkedAddons.join(', ') : 'нет')
+        ];
+        if (district) {
+          lines.push('• Район / дата: ' + district);
+        }
+        lines.push('• Расчёт на сайте: от ' + formatted + ' ₸');
+        lastOrderMessage = lines.join('\n');
+
+        var waUrl = 'https://wa.me/' + PHONE_NUMBER + '?text=' + encodeURIComponent(lastOrderMessage);
+        if (waOrderBtn) waOrderBtn.setAttribute('href', waUrl);
+        if (stickyWaBtn) stickyWaBtn.setAttribute('href', waUrl);
+        if (footerWaBtn) footerWaBtn.setAttribute('href', waUrl);
+
+        if (trackEvent) {
+          window.AlmatyCleanAnalytics.track('calc_update', {
+            type: currentType,
+            area: area,
+            baths: bathCount,
+            total: finalTotal
+          });
+        }
+      }
+
+      function selectCleaningType(typeKey) {
+        for (var i = 0; i < typeButtons.length; i++) {
+          var btn = typeButtons[i];
+          if (btn.getAttribute('data-type') === typeKey) {
+            btn.classList.add('selected');
+            currentType = typeKey;
+            currentRate = Number(btn.getAttribute('data-rate')) || 350;
+            currentLabel = btn.getAttribute('data-label') || 'Уборка';
+          } else {
+            btn.classList.remove('selected');
+          }
+        }
+        updateCalculator(true);
+      }
+
+      for (idx = 0; idx < typeButtons.length; idx++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            selectCleaningType(btn.getAttribute('data-type'));
+          });
+        })(typeButtons[idx]);
+      }
+
+      if (areaSlider) {
+        areaSlider.addEventListener('input', function () { updateCalculator(false); });
+        areaSlider.addEventListener('change', function () { updateCalculator(true); });
+      }
+
+      for (idx = 0; idx < chipButtons.length; idx++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            if (areaSlider) {
+              areaSlider.value = btn.getAttribute('data-area');
+              updateCalculator(true);
+            }
+          });
+        })(chipButtons[idx]);
+      }
+
+      if (bathMinusBtn) {
+        bathMinusBtn.addEventListener('click', function () {
+          if (bathCount > 1) {
+            bathCount -= 1;
+            updateCalculator(true);
+          }
+        });
+      }
+
+      if (bathPlusBtn) {
+        bathPlusBtn.addEventListener('click', function () {
+          if (bathCount < 6) {
+            bathCount += 1;
+            updateCalculator(true);
+          }
+        });
+      }
+
+      for (idx = 0; idx < addonInputs.length; idx++) {
+        addonInputs[idx].addEventListener('change', function () {
+          updateCalculator(true);
+        });
+      }
+
+      if (districtInput) {
+        districtInput.addEventListener('input', function () {
+          updateCalculator(false);
+        });
+      }
+
+      if (copyCalcBtn) {
+        copyCalcBtn.addEventListener('click', function () {
+          var ok = copyTextSafe(lastOrderMessage);
+          if (ok) {
+            showToast('Текст расчёта скопирован!');
+            window.AlmatyCleanAnalytics.track('copy_calc', { ok: true });
+          } else {
+            showToast('Не удалось скопировать — нажмите WhatsApp');
+          }
+        });
+      }
+
+      /* Переходы из карточек услуг прямо в калькулятор */
+      var selectServiceBtns = document.querySelectorAll('[data-select-type]');
+      for (idx = 0; idx < selectServiceBtns.length; idx++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var typeKey = btn.getAttribute('data-select-type');
+            selectCleaningType(typeKey);
+            switchTab('calc', true);
+            showToast('Выбран тип: ' + currentLabel);
+            window.AlmatyCleanAnalytics.track('service_select', { type: typeKey });
+          });
+        })(selectServiceBtns[idx]);
+      }
+
+      var addAddonBtns = document.querySelectorAll('[data-add-addon]');
+      for (idx = 0; idx < addAddonBtns.length; idx++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var targetId = btn.getAttribute('data-add-addon');
+            var checkbox = document.getElementById(targetId);
+            if (checkbox) {
+              checkbox.checked = true;
+              updateCalculator(true);
+              switchTab('calc', true);
+              showToast('Добавлено: ' + (checkbox.getAttribute('data-name') || 'услуга'));
+            }
+          });
+        })(addAddonBtns[idx]);
+      }
+
+      /* Интерактивный слайдер До / После */
+      var baStage = document.getElementById('ba-stage');
+      var baAfterLayer = document.getElementById('ba-after-layer');
+      var baAfterSvg = document.getElementById('ba-after-svg');
+      var baHandle = document.getElementById('ba-handle');
+      var baRange = document.getElementById('ba-range');
+
+      function syncBeforeAfterSize() {
+        if (!baStage || !baAfterSvg) return;
+        var w = baStage.clientWidth;
+        if (w > 0) {
+          baAfterSvg.style.width = w + 'px';
+        }
+      }
+
+      function updateBeforeAfter(percent) {
+        var val = Number(percent);
+        if (isNaN(val)) val = 50;
+        if (val < 5) val = 5;
+        if (val > 95) val = 95;
+        if (baAfterLayer) baAfterLayer.style.width = val + '%';
+        if (baHandle) baHandle.style.left = val + '%';
+      }
+
+      if (baRange) {
+        baRange.addEventListener('input', function () {
+          updateBeforeAfter(baRange.value);
+        });
+        baRange.addEventListener('change', function () {
+          updateBeforeAfter(baRange.value);
+          window.AlmatyCleanAnalytics.track('slider_interact', { value: Number(baRange.value) });
+        });
+      }
+
+      window.addEventListener('resize', syncBeforeAfterSize);
+
+      /* Плашки-заглушки 2ГИС / Instagram / TikTok */
+      var placeholderBtns = document.querySelectorAll('[data-placeholder-link]');
+      for (idx = 0; idx < placeholderBtns.length; idx++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var name = btn.getAttribute('data-placeholder-link');
+            showToast('Сюда добавим вашу реальную ссылку на ' + name);
+          });
+        })(placeholderBtns[idx]);
+      }
+
+      /* Аккордеон FAQ */
+      var faqTriggers = document.querySelectorAll('.faq-trigger');
+      for (idx = 0; idx < faqTriggers.length; idx++) {
+        (function (trigger) {
+          trigger.addEventListener('click', function () {
+            var item = trigger.parentNode;
+            if (!item || !item.classList) return;
+            var isOpen = item.classList.contains('open');
+            if (isOpen) {
+              item.classList.remove('open');
+              trigger.setAttribute('aria-expanded', 'false');
+            } else {
+              item.classList.add('open');
+              trigger.setAttribute('aria-expanded', 'true');
+            }
+            window.AlmatyCleanAnalytics.track('faq_toggle', { open: !isOpen });
+          });
+        })(faqTriggers[idx]);
+      }
+
+      /* Аналитика кликов по WhatsApp и телефону */
+      var waLinks = document.querySelectorAll('[data-track-wa]');
+      for (idx = 0; idx < waLinks.length; idx++) {
+        (function (link) {
+          link.addEventListener('click', function () {
+            window.AlmatyCleanAnalytics.track('wa_click', { source: link.getAttribute('data-track-wa') });
+          });
+        })(waLinks[idx]);
+      }
+
+      var callLinks = document.querySelectorAll('[data-track-call]');
+      for (idx = 0; idx < callLinks.length; idx++) {
+        (function (link) {
+          link.addEventListener('click', function () {
+            window.AlmatyCleanAnalytics.track('call_click', { source: link.getAttribute('data-track-call') });
+          });
+        })(callLinks[idx]);
+      }
+
+      /* Первичная инициализация при загрузке */
+      updateCalculator(false);
+      updateBeforeAfter(50);
+      syncBeforeAfterSize();
+    })();
+  </script>
+</body>
+</html>
